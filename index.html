@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PekabooSimer | Blog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#">HOME</a>
+                <a href="#">ACERCA DE</a>
+                <a href="mailto:pekabosims@gmail.com">CONTACTO</a>
+                
+                <div class="dropdown">
+                    <button class="dropbtn" onclick="toggleMenu()">CATEGORIAS <i class="fa-solid fa-chevron-down"></i></button>
+                    <div id="categoryMenu" class="dropdown-content">
+                        <a href="#">CC Finds</a>
+                        <a href="#">Presets Gshade</a>
+                        <a href="#">Tutoriales</a>
+                        <a href="#">Mods</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-icons">
+                <a href="https://youtube.com/@pekasims?si=x20w_KouyxvnQ2Ut"><i class="fab fa-youtube"></i></a>
+                <a href="https://x.com/pekasims"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/pekasims/"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@pekaboocrochet"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.patreon.com/c/pekasims?vanity=user"><i class="fab fa-patreon"></i></a>
+                <a href="#"><i class="fa fa-search"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="main-header">
+        <h1 class="logo">pekaboo</h1>
+    </header>
+
+    <div class="category-header">
+        <p class="italic-text">posts in</p>
+        <h2 class="category-name">MIS SIMS</h2>
+    </div>
+
+    <main class="content-container">
+    <div class="posts-grid">
+        
+        <article class="post-item">
+    <a href="post.cc.finds.html" style="text-decoration: none; color: inherit;">
+        <div class="image-box">
+            <img src="haulmayo_mini.png" alt="CC Finds">
+        </div>
+        <p class="post-info">Mayo 10, 2026 <span>by PEKABOOSIMER</span></p>
+        <h3 class="post-title">Haul Mayo CC Finds +50 Links</h3>
+    </a>
+</article>
+            </a>
+        </article>
+
+        </div>
+</main>
+    <script>
+        /* Función para mostrar/ocultar el menú de categorías */
+        function toggleMenu() {
+            document.getElementById("categoryMenu").classList.toggle("show");
+        }
+
+        /* Cerrar el menú si se hace clic fuera */
+        window.onclick = function(event) {
+            if (!event.target.matches('.dropbtn')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
